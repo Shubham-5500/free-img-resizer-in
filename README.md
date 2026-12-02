@@ -4,10 +4,10 @@ A fast, lightweight web utility to resize and optimize images directly in your b
 🔗 **[Live Demo](https://free-img-resizer-in.vercel.app)**
 
 ## ✨ Key Features
-- **Custom Dimensions & Scaling:**
-- **Instant Browser Processing:**
-- **Format & Quality Control:**
-- **Responsive UI:**
+- **Custom Dimensions & Scaling**
+- **Instant Browser Processing**
+- **Format & Quality Control**
+- **Responsive UI**
 
 ## 🛠️ Tech Stack
 - **Framework:** Vite.js
