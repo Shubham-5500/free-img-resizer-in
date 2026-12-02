@@ -18,7 +18,7 @@ A fast, lightweight web utility to resize and optimize images directly in your b
 
 ## 🤖 AI-Assisted Development Workflow
 *Built using AI-assisted engineering to accelerate UI prototyping while maintaining manual control over image processing logic and user experience.*
-- **Tools Used:** [Lovalbe.dev](https://lovable.dev)
+- **Tools Used:** [Lovable.dev](https://lovable.dev)
 - **My Role:** Designed the user flow, structured components, handled client-side file/canvas logic, and deployed to Vercel.
 
 ## 🚀 Getting Started
